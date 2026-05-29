@@ -1,3 +1,4 @@
+
 * Number Guessing Game
 
 A Java-based console application where players try to guess a randomly generated number within a limited number of attempts.
@@ -46,3 +47,5 @@ A Java-based console application where players try to guess a randomly generated
 - Leaderboard system
 - File handling for score storage
 - Web version using HTML, CSS, and JavaScript
+=======
+# Number-Guessing-Game
